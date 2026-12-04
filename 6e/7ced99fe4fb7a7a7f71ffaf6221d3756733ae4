@@ -1,0 +1,19 @@
+packages/video/__tests__/video.test.ts
+  s_85e80a63043263::t_9a89fc4983125b 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "6e7ced99fe4fb7a7a7f71ffaf6221d3756733ae4",
+  "prompts": {},
+  "sessions": {
+    "s_85e80a63043263": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_b601aec3-a1e5-4c3a-bdf0-805465489a60",
+        "model": "auto"
+      },
+      "human_author": "Toni Padilla <toni.padilla@vonage.com>"
+    }
+  }
+}
