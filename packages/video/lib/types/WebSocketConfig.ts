@@ -39,8 +39,14 @@ export type WebSocketConfig = {
    */
   audioTransport?: AudioTransport;
 
-   /**
-   * Controls which session streams the WebSocket connection subscribes to.
+  /**
+   * Controls which session streams the WebSocket connection subscribes to. `selected` subscribes to the streams
+   * array, `all` subscribes to every stream and ignores the streams array, and `none` subscribes to no streams.
+   * With `selected`, a missing or empty streams array behaves like `none`. The `none` mode requires a
+   * bidirectional connection. If omitted, the API uses the legacy streams-array behavior.
+   * `selected` subscribes to the streams array, `all` subscribes to all streams,
+   * and `none` subscribes to no streams. If omitted, the API uses the legacy
+   * streams-array behavior.
    */
   subscriptionMode?: SubscriptionMode;
 }
